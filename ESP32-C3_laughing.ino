@@ -1,3 +1,5 @@
+// created using https://animator.wokwi.com/
+
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
